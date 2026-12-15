@@ -91,4 +91,6 @@ urlpatterns = [
      path('get_notifications_by_user_id_for_medicineremainder/',get_notifications_by_user_id_for_medicineremainder,name='get_notifications_by_user_id_for_medicineremainder'),
      path('update_addednotification_for_medicineremainder/',update_addednotification_for_medicineremainder,name='update_addednotification_for_medicineremainder'),
      path('edit_remainder_response/',edit_remainder_response,name='edit_remainder_response'),
+     path('add_FCMDevice_for_bringmycare/', add_FCMDevice_for_drishti, name='add_FCMDevice_for_bringmycare'),
+
 ]

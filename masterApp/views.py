@@ -4372,7 +4372,7 @@ def get_certificate_issue_details_by_patientid(request):
             doctor_name = f"{cert.doctor_id.doctor_firstname} {cert.doctor_id.doctor_lastname}" if cert.doctor_id else "Unknown"
 
             # Generate PDF URL dynamically
-            pdf_url = f"https://drishtis.app/bringmycaremaster/static/MedicalCertificates/certificate_{cert.CertificateIssue_id}.pdf"
+            pdf_url = f"https://bringmycare.app/master/static/MedicalCertificates/certificate_{cert.CertificateIssue_id}.pdf"
 
             certificate_list.append({
                 'CertificateIssue_id': cert.CertificateIssue_id,
